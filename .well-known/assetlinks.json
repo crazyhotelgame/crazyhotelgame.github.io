@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.crazyhotelgame",
+      "sha256_cert_fingerprints": [
+        "72:96:58:55:EF:5D:FA:37:8E:67:EB:17:6F:86:A1:54:14:B4:F0:19:25:49:E4:66:00:EC:B0:88:D8:23:7F:04"
+      ]
+    }
+  }
+]
